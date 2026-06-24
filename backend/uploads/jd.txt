@@ -1,0 +1,55 @@
+Job Title: Backend Python Developer
+
+Company: TechNova Solutions
+
+Location: Hyderabad, India
+
+Experience Required:
+3+ Years
+
+Employment Type:
+Full-Time
+
+Job Description:
+
+We are looking for a highly motivated Backend Python Developer to join our engineering team. The ideal candidate should have strong experience in designing and developing scalable REST APIs and backend services.
+
+Required Skills:
+- Python
+- FastAPI
+- PostgreSQL
+- Docker
+- Git
+- REST APIs
+- SQL
+- Linux
+
+Preferred Skills:
+- AWS
+- Redis
+- Kubernetes
+- CI/CD
+- Microservices
+
+Education:
+- Bachelor's Degree in Computer Science, Information Technology, or related field.
+- B.Tech / BE / MCA preferred.
+
+Responsibilities:
+- Design and develop backend APIs using FastAPI.
+- Build scalable and secure web services.
+- Work with PostgreSQL databases.
+- Collaborate with frontend developers and DevOps engineers.
+- Write clean, maintainable, and well-documented code.
+- Participate in code reviews and technical discussions.
+- Optimize application performance.
+
+Nice to Have:
+- Experience with AI or Machine Learning projects.
+- Experience with OCR or Document Processing systems.
+- Knowledge of cloud deployment and container orchestration.
+
+Soft Skills:
+- Strong communication skills.
+- Good problem-solving ability.
+- Team player with a learning mindset.
